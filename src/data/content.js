@@ -13,8 +13,8 @@ export const profile = {
   name: "Gayathri Perumal",
   shortName: "Gaya",
   role: "Senior Software Engineer",
-  location: "Bengaluru, India",
-  city: "Bengaluru",
+  location: "Chennai, India",
+  city: "Chennai",
   timeZone: "Asia/Kolkata",
 
   // The one line under the greeting.
@@ -55,9 +55,9 @@ export const marquee = [
 
 export const about = {
   paragraphs: [
-    "Hi, I'm Gayathri Perumal, a senior software engineer living in Bengaluru. I've spent over seven years in tech, working with product companies. I started with frontend development and have worked with React and React Native for over six years. Recently, I've been working on the backend too, so I now call myself a full-stack engineer.",
+    "Hi, I'm Gayathri Perumal, a senior software engineer living in Chennai. I've spent over seven years in tech, working with product companies. I started with frontend development and have worked with React and React Native for over six years. Recently, I've been working on the backend too, so I now call myself a full-stack engineer.",
     "Outside of work, I enjoy going to conferences, tech events, and community meetups to meet fellow techies. I also mentor college students, freshers, and people navigating challenges in the tech industry. Supporting and encouraging women in tech matters a lot to me.",
-    "I tweet a lot and spend a good chunk of my time on X. I love a good coffee and a peaceful walk around Agara Lake or one of Bengaluru's beautiful parks. I also enjoy making salad bowls and smoothie bowls. I like eating healthy, and making a good bowl is something I look forward to.",
+    "I tweet a lot and spend a good chunk of my time on X. I love a good coffee and a peaceful walk around Chennai. I also enjoy making salad bowls and smoothie bowls. I like eating healthy, and making a good bowl is something I look forward to.",
   ],
 };
 

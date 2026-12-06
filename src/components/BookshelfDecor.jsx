@@ -30,8 +30,8 @@ export function ShelfClock() {
     return () => clearInterval(timer);
   }, []);
   const time = clockFormat.format(now);
-  return <div className="shelf-clock" title={`Bengaluru · ${time} IST`}>
-    <time dateTime={now.toISOString()} aria-label={`Bengaluru time: ${time} IST`}>{time.slice(0, 5)}</time>
-    <span>BENGALURU · IST</span>
+  return <div className="shelf-clock" title={`Chennai · ${time} IST`}>
+    <time dateTime={now.toISOString()} aria-label={`Chennai time: ${time} IST`}>{time.slice(0, 5)}</time>
+    <span>CHENNAI · IST</span>
   </div>;
 }
